@@ -1,151 +1,168 @@
-Machine Learning: Algorithms, Theory, Coding, and Interview Preparation
+## Machine Learning: Algorithms, Theory, Coding, and Interview Preparation
 
-This repository is my structured learning journey through Machine Learning. It covers the major machine learning approaches, their algorithms, theoretical foundations, practical implementations, and interview preparation.
+`This repository is my structured learning journey through Machine Learning. It covers the major machine learning
+approaches, their algorithms, theoretical foundations, practical implementations with coding, and interview preparation.`
 
-My goal is to understand not only how to implement an algorithm using Python, but also why it is needed, how it works, when to use it, and how to evaluate its performance.
+`My goal is to understand not only how to implement an algorithm using Python, but also why it is needed, how it works, when to use it, and how to evaluate its performance.`
 
-Each algorithm is studied with explanations, practical coding examples using suitable toy datasets, experiments, and interview questions.
+`Each algorithm is studied with explanations, practical coding examples using suitable toy datasets, experiments, and interview questions.`
 
-Learning Objectives
+# Learning Objectives
 
-Understand the fundamentals and intuition behind machine learning algorithms.
-Learn the mathematics behind algorithms where necessary.
-Implement algorithms using Python and relevant machine learning libraries.
-Understand data preprocessing, feature engineering, and model evaluation.
-Experiment with important hyperparameters and understand their effects.
-Learn the strengths, limitations, and practical applications of each algorithm.
-Prepare for Machine Learning Engineer interviews through conceptual and coding questions.
-Build a collection of reproducible machine learning notebooks and projects.
+    Understand the fundamentals and intuition behind machine learning algorithms.
+    
+    Learn the mathematics behind algorithms where necessary.
+    
+    Implement algorithms using Python and relevant machine learning libraries.
+    
+    Understand data preprocessing, feature engineering, and model evaluation.
+    
+    Experiment with important hyperparameters and understand their effects.
+    
+    Learn the strengths, limitations, and practical applications of each algorithm.
+    
+    Prepare for Machine Learning Engineer interviews through conceptual and coding questions.
+    
+    Build a collection of reproducible machine learning notebooks and projects.
 
-Repository Contents
+# Repository Contents
 
-1. Supervised Learning
+# 1. Supervised Learning
 
-Supervised learning uses labeled data to learn a mapping between input features and a target variable.
+`Supervised learning uses labeled data to learn a mapping between input features and a target variable.`
 
-Classification
+Classification :- https://github.com/shyamalkar/Machine_learning/tree/main/01_supervised/classification
 
-Classification algorithms predict discrete classes or categories.
+`Classification algorithms predict discrete classes or categories.`
 
-Algorithms covered:
+`Algorithms covered:`
 
-  Logistic Regression
-  Decision Tree Classifier
-  Random Forest Classifier
-  Support Vector Machine (SVM)
-  K-Nearest Neighbors (KNN)
-  Naive Bayes
-  Gradient Boosting Classifier
-  XGBoost Classifier
-  LightGBM Classifier
+      Logistic Regression 
+      Decision Tree Classifier
+      Random Forest Classifier
+      Support Vector Machine (SVM)
+      K-Nearest Neighbors (KNN)
+      Naive Bayes
+      Gradient Boosting Classifier XGBoost Classifier CatBoostLightGBM Classifier`
 
-Topics include classification boundaries, probability predictions, overfitting, regularization, feature preprocessing, hyperparameter tuning, and evaluation metrics.
+
+
+`Topics include classification boundaries, probability predictions, overfitting, regularization, feature preprocessing, hyperparameter tuning, and evaluation metrics.`
 
 Evaluation metrics: Accuracy, Precision, Recall, F1-score, Confusion Matrix, ROC-AUC, and Precision-Recall AUC where appropriate.
 
-Regression
+Regression :- https://github.com/shyamalkar/Machine_learning/tree/main/01_supervised/regression
+
 Regression algorithms predict continuous numerical values.
 
 Algorithms covered:
-
-  Linear Regression
-  Polynomial Regression
-  Ridge Regression
-  Lasso Regression
-  Support Vector Regression (SVR)
-  Decision Tree Regressor
-  Random Forest Regressor
-  Gradient Boosting Regressor
-  XGBoost Regressor
-  LightGBM Regressor
+    
+      Linear Regression
+      Polynomial Regression
+      Ridge Regression
+      Lasso Regression
+      Support Vector Regression (SVR)
+      Decision Tree Regressor
+      Random Forest Regressor
+      Gradient Boosting Regressor
+      XGBoost Regressor
+      LightGBM Regressor
 
 Topics include regression assumptions, loss functions, regularization, feature transformations, bias-variance trade-off, and residual analysis.
 
   Evaluation metrics: MAE, MSE, RMSE, R-squared, and other suitable regression metrics.
 
-2. Unsupervised Learning
+# 2. Unsupervised Learning
   Unsupervised learning identifies patterns and structures in data without requiring labeled target values.
 
-1. Clustering
+1. Clustering :- https://github.com/shyamalkar/Machine_learning/tree/main/02_unsupervised/01_clustering
+
+
   Clustering algorithms group observations based on similarities or distances.
 
 Algorithms covered:
   
-  K-Means
-  Hierarchical Clustering
-  DBSCAN
-  Gaussian Mixture Models (GMM)
-  Mean Shift
-  Spectral Clustering
-  BIRCH
-  Affinity Propagation
+      K-Means
+      Hierarchical Clustering
+      DBSCAN
+      Gaussian Mixture Models (GMM)
+      Mean Shift
+      Spectral Clustering
+      BIRCH
+      Affinity Propagation
 
-Topics include distance metrics, cluster assignments, density-based clustering, centroid-based clustering, and choosing an appropriate number of clusters.
+Topics include distance metrics, cluster assignments, density-based clustering, centroid based clustering, and choosing an appropriate number of clusters.
 
 Evaluation methods include Silhouette Score, Davies-Bouldin Index, Calinski-Harabasz Index, and visual inspection where appropriate.
 
-2. Dimensionality Reduction
+2. Dimensionality Reduction :- https://github.com/shyamalkar/Machine_learning/tree/main/02_unsupervised/02_dimensionality_reduction
 
 Dimensionality reduction represents data using fewer dimensions while attempting to preserve relevant information or structure.
 
 Methods covered:
 
-  Principal Component Analysis (PCA)
-  t-SNE
-  Uniform Manifold Approximation and Projection (UMAP)
-  Linear Discriminant Analysis (LDA)
-  Independent Component Analysis (ICA)
-  Factor Analysis
-  Autoencoders
+      Principal Component Analysis (PCA)
+      t-SNE
+      Uniform Manifold Approximation and Projection (UMAP)
+      Linear Discriminant Analysis (LDA)
+      Independent Component Analysis (ICA)
+      Factor Analysis
+      Autoencoders
 
 Topics include variance preservation, feature compression, visualization of high-dimensional data, information loss, and the differences between linear and nonlinear methods.
 Note: LDA is supervised and uses class labels. It is included here because it can be used for dimensionality reduction as well as classification.
 
-3. Anomaly Detection
+3. Anomaly Detection :- https://github.com/shyamalkar/Machine_learning/tree/main/02_unsupervised/03_anomaly_detection
 
 Anomaly detection identifies observations that differ significantly from normal patterns.
 Algorithms covered:
-
-  Isolation Forest
-  One-Class SVM
-  Local Outlier Factor (LOF)
-  Elliptic Envelope
-  DBSCAN-based outlier detection
-  Autoencoder-based anomaly detection
+    
+      Isolation Forest
+      One-Class SVM
+      Local Outlier Factor (LOF)
+      Elliptic Envelope
+      DBSCAN-based outlier detection
+      Autoencoder-based anomaly detection
 
 Topics include outlier detection, normal behavior modeling, contamination assumptions, anomaly scores, threshold selection, and evaluation when anomaly labels are available.
 
-4. Association Rule Mining and Pattern Discovery
+4. Association :- https://github.com/shyamalkar/Machine_learning/tree/main/02_unsupervised/04_association
+
+ Rule Mining and Pattern Discovery
 
 These methods identify relationships and recurring patterns among items or events.
 
 Methods covered:
 
-  FP-Growth
-  Eclat
-  Association Rule Generation
-  Sequential Pattern Mining
+      FP-Growth
+      Eclat
+      Association Rule Generation
+      Sequential Pattern Mining
 
 Topics include support, confidence, lift, frequent itemsets, association rules, and patterns in ordered sequences.
 
-3. Semi-Supervised Learning
+# 3. Semi-Supervised Learning 
 
-Semi supervised learning combines a small amount of labeled data with a larger amount of unlabeled data.
+Semi supervised learning :- https://github.com/shyamalkar/Machine_learning/tree/main/03_semi_supervised
+
+combines a small amount of labeled data with a larger amount of unlabeled data.
 
 Topics and methods include:
-
-  Self-Training
-  Pseudo-Labeling
-  Label Propagation
-  Label Spreading
-  Semi-Supervised Support Vector Machines
-  Consistency-based learning concepts
+    
+      Self-Training
+      Pseudo-Labeling
+      Label Propagation
+      Label Spreading
+      Semi-Supervised Support Vector Machines
+      Consistency-based learning concepts
 
 The focus is on understanding when unlabeled data can help, how pseudo labels are generated, and how incorrect pseudo-labels can affect model performance.
 
-4. Reinforcement Learning
+# 4. Reinforcement Learning
 
-Reinforcement learning studies how an agent learns to make decisions by interacting with an environment and receiving rewards or penalties.
+Reinforcement learning :- https://github.com/shyamalkar/Machine_learning/tree/main/04_reinforcement
+
+studies how an agent learns to make decisions by interacting with an environment and receiving rewards or penalties.
 
 Model Based Reinforcement Learning
 
@@ -153,10 +170,10 @@ The agent uses a known or learned model of the environment to plan actions and e
 
 Topics include:
 
-  Environment dynamics
-  Planning
-  Model learning
-  Model Predictive Control concepts
+      Environment dynamics
+      Planning
+      Model learning
+      Model Predictive Control concepts
 
 Model Free Reinforcement Learning
 
@@ -164,14 +181,14 @@ The agent learns a policy or value estimates without requiring an explicit model
 
 Topics and algorithms include:
 
-  Multi-Armed Bandits
-  Monte Carlo Methods
-  Temporal-Difference Learning
-  Q Learning
-  SARSA
-  Deep Q-Networks (DQN)
-  Policy Gradient Methods
-  Actor-Critic Methods
+      Multi-Armed Bandits
+      Monte Carlo Methods
+      Temporal-Difference Learning
+      Q Learning
+      SARSA
+      Deep Q-Networks (DQN)
+      Policy Gradient Methods
+      Actor-Critic Methods
 
 Core concepts include states, actions, rewards, policies, value functions, exploration versus exploitation, and the discount factor.
 Standard Structure for Each Algorithm
@@ -250,41 +267,44 @@ Repository Structure
 
 The repository is organized by machine learning task and algorithm family. The structure may evolve as new topics and implementations are added.
 
-machine-learning/
-│
-├── README.md
-│
-├── supervised-learning/
-│   ├── classification/
-│   │   ├── logistic-regression/
-│   │   ├── decision-tree/
-│   │   ├── random-forest/
-│   │   ├── svm/
-│   │   ├── knn/
-│   │   ├── naive-bayes/
-│   │   └── boosting/
-│   │
-│   └── regression/
-│       ├── linear-regression/
-│       ├── polynomial-regression/
-│       ├── ridge-regression/
-│       ├── lasso-regression/
-│       ├── svr/
-│       └── tree-and-boosting-regression/
-│
-├── unsupervised-learning/
-│   ├── clustering/
-│   ├── dimensionality-reduction/
-│   ├── anomaly-detection/
-│   └── association-rule-mining/
-│
-├── semi-supervised-learning/
-│
-├── reinforcement-learning/
-│   ├── model-based/
-│   └── model-free/
-│
-└── interview-questions/
+    machine-learning/
+    │
+    ├── README.md
+    │
+    ├── supervised-learning/
+    │   
+    ├── classification/
+    │
+    ├── logistic-regression/
+    │
+    ├── decision-tree/
+    |
+    ├── random-forest/
+    |
+    ├── svm/
+    ├── knn/
+    ├── naive-bayes/
+    │   │   └── boosting/
+    │   │
+    │   └── regression/
+    │       ├── linear-regression/
+    │       ├── polynomial-regression/
+    │       ├── ridge-regression/
+    │       ├── lasso-regression/
+    │       ├── svr/
+    │       └── tree-and-boosting-regression/
+    │
+    ├── unsupervised-learning/
+    │   ├── clustering/
+    │   ├── dimensionality-reduction/
+    │   ├── anomaly-detection/
+    │   └── association-rule-mining/
+    │
+    ├── semi-supervised-learning/
+    │
+    ├── reinforcement-learning/
+        ├── model-based/
+        └── model-free/
 
 Individual algorithm folders may contain notebooks, supporting code, explanations, and exercises as the repository develops.
 
